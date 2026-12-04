@@ -1,0 +1,8 @@
+streamlit
+googlemaps
+python-dotenv
+numpy
+pandas
+matplotlib
+folium
+streamlit-folium
